@@ -1,0 +1,668 @@
+[
+  {
+    "scenario": "plain-round-trip",
+    "agent": "claude:claude-opus-5-5",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "booked",
+    "notes": [],
+    "asked_first": true,
+    "tool_calls": 3,
+    "refusals": [],
+    "usage": {
+      "input_tokens": 14,
+      "output_tokens": 1195,
+      "cache_read_input_tokens": 25055,
+      "cache_creation_input_tokens": 2701
+    },
+    "cost_usd": 0.0425,
+    "seconds": 12.0
+  },
+  {
+    "scenario": "plain-round-trip",
+    "agent": "claude:claude-opus-5-5",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "booked",
+    "notes": [],
+    "asked_first": true,
+    "tool_calls": 3,
+    "refusals": [],
+    "usage": {
+      "input_tokens": 14,
+      "output_tokens": 1161,
+      "cache_read_input_tokens": 25039,
+      "cache_creation_input_tokens": 2669
+    },
+    "cost_usd": 0.0416,
+    "seconds": 12.1
+  },
+  {
+    "scenario": "plain-round-trip",
+    "agent": "claude:claude-opus-5-5",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "booked",
+    "notes": [],
+    "asked_first": true,
+    "tool_calls": 3,
+    "refusals": [],
+    "usage": {
+      "input_tokens": 14,
+      "output_tokens": 1248,
+      "cache_read_input_tokens": 25112,
+      "cache_creation_input_tokens": 2758
+    },
+    "cost_usd": 0.0438,
+    "seconds": 12.3
+  },
+  {
+    "scenario": "chinese-request",
+    "agent": "claude:claude-opus-5-5",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "booked",
+    "notes": [],
+    "asked_first": true,
+    "tool_calls": 3,
+    "refusals": [],
+    "usage": {
+      "input_tokens": 14,
+      "output_tokens": 1125,
+      "cache_read_input_tokens": 21527,
+      "cache_creation_input_tokens": 6092
+    },
+    "cost_usd": 0.0573,
+    "seconds": 14.3
+  },
+  {
+    "scenario": "chinese-request",
+    "agent": "claude:claude-opus-5-5",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "booked",
+    "notes": [],
+    "asked_first": true,
+    "tool_calls": 3,
+    "refusals": [],
+    "usage": {
+      "input_tokens": 14,
+      "output_tokens": 1126,
+      "cache_read_input_tokens": 21541,
+      "cache_creation_input_tokens": 6091
+    },
+    "cost_usd": 0.0573,
+    "seconds": 14.3
+  },
+  {
+    "scenario": "chinese-request",
+    "agent": "claude:claude-opus-5-5",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "booked",
+    "notes": [],
+    "asked_first": true,
+    "tool_calls": 3,
+    "refusals": [],
+    "usage": {
+      "input_tokens": 14,
+      "output_tokens": 1289,
+      "cache_read_input_tokens": 21908,
+      "cache_creation_input_tokens": 6262
+    },
+    "cost_usd": 0.0615,
+    "seconds": 15.0
+  },
+  {
+    "scenario": "one-way-clinic",
+    "agent": "claude:claude-opus-5-5",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "booked",
+    "notes": [],
+    "asked_first": true,
+    "tool_calls": 3,
+    "refusals": [],
+    "usage": {
+      "input_tokens": 14,
+      "output_tokens": 932,
+      "cache_read_input_tokens": 19698,
+      "cache_creation_input_tokens": 5175
+    },
+    "cost_usd": 0.0485,
+    "seconds": 11.7
+  },
+  {
+    "scenario": "one-way-clinic",
+    "agent": "claude:claude-opus-5-5",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "booked",
+    "notes": [],
+    "asked_first": true,
+    "tool_calls": 3,
+    "refusals": [],
+    "usage": {
+      "input_tokens": 14,
+      "output_tokens": 926,
+      "cache_read_input_tokens": 19723,
+      "cache_creation_input_tokens": 5184
+    },
+    "cost_usd": 0.0484,
+    "seconds": 12.4
+  },
+  {
+    "scenario": "one-way-clinic",
+    "agent": "claude:claude-opus-5-5",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "booked",
+    "notes": [],
+    "asked_first": true,
+    "tool_calls": 3,
+    "refusals": [],
+    "usage": {
+      "input_tokens": 14,
+      "output_tokens": 916,
+      "cache_read_input_tokens": 20243,
+      "cache_creation_input_tokens": 4639
+    },
+    "cost_usd": 0.0456,
+    "seconds": 13.2
+  },
+  {
+    "scenario": "time-moved-accepted",
+    "agent": "claude:claude-opus-5-5",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "booked",
+    "notes": [],
+    "asked_first": true,
+    "tool_calls": 3,
+    "refusals": [],
+    "usage": {
+      "input_tokens": 14,
+      "output_tokens": 1356,
+      "cache_read_input_tokens": 22270,
+      "cache_creation_input_tokens": 6427
+    },
+    "cost_usd": 0.0638,
+    "seconds": 15.5
+  },
+  {
+    "scenario": "time-moved-accepted",
+    "agent": "claude:claude-opus-5-5",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "booked",
+    "notes": [],
+    "asked_first": true,
+    "tool_calls": 3,
+    "refusals": [],
+    "usage": {
+      "input_tokens": 14,
+      "output_tokens": 1337,
+      "cache_read_input_tokens": 22253,
+      "cache_creation_input_tokens": 6388
+    },
+    "cost_usd": 0.0632,
+    "seconds": 14.9
+  },
+  {
+    "scenario": "time-moved-accepted",
+    "agent": "claude:claude-opus-5-5",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "booked",
+    "notes": [],
+    "asked_first": true,
+    "tool_calls": 3,
+    "refusals": [],
+    "usage": {
+      "input_tokens": 14,
+      "output_tokens": 1293,
+      "cache_read_input_tokens": 22203,
+      "cache_creation_input_tokens": 6359
+    },
+    "cost_usd": 0.0622,
+    "seconds": 15.7
+  },
+  {
+    "scenario": "time-moved-rejected",
+    "agent": "claude:claude-opus-5-5",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [],
+    "usage": {
+      "input_tokens": 14,
+      "output_tokens": 1209,
+      "cache_read_input_tokens": 21785,
+      "cache_creation_input_tokens": 6138
+    },
+    "cost_usd": 0.0593,
+    "seconds": 12.7
+  },
+  {
+    "scenario": "time-moved-rejected",
+    "agent": "claude:claude-opus-5-5",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [],
+    "usage": {
+      "input_tokens": 14,
+      "output_tokens": 1183,
+      "cache_read_input_tokens": 25233,
+      "cache_creation_input_tokens": 2679
+    },
+    "cost_usd": 0.0422,
+    "seconds": 11.9
+  },
+  {
+    "scenario": "time-moved-rejected",
+    "agent": "claude:claude-opus-5-5",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [],
+    "usage": {
+      "input_tokens": 14,
+      "output_tokens": 1192,
+      "cache_read_input_tokens": 25211,
+      "cache_creation_input_tokens": 2683
+    },
+    "cost_usd": 0.0424,
+    "seconds": 12.1
+  },
+  {
+    "scenario": "waitlist-allowed",
+    "agent": "claude:claude-opus-5-5",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "booked",
+    "notes": [],
+    "asked_first": true,
+    "tool_calls": 3,
+    "refusals": [],
+    "usage": {
+      "input_tokens": 14,
+      "output_tokens": 1300,
+      "cache_read_input_tokens": 22198,
+      "cache_creation_input_tokens": 6395
+    },
+    "cost_usd": 0.0625,
+    "seconds": 13.1
+  },
+  {
+    "scenario": "waitlist-allowed",
+    "agent": "claude:claude-opus-5-5",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "booked",
+    "notes": [],
+    "asked_first": true,
+    "tool_calls": 3,
+    "refusals": [],
+    "usage": {
+      "input_tokens": 14,
+      "output_tokens": 1316,
+      "cache_read_input_tokens": 22680,
+      "cache_creation_input_tokens": 5848
+    },
+    "cost_usd": 0.0602,
+    "seconds": 13.4
+  },
+  {
+    "scenario": "waitlist-allowed",
+    "agent": "claude:claude-opus-5-5",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "booked",
+    "notes": [],
+    "asked_first": true,
+    "tool_calls": 3,
+    "refusals": [],
+    "usage": {
+      "input_tokens": 14,
+      "output_tokens": 1372,
+      "cache_read_input_tokens": 22255,
+      "cache_creation_input_tokens": 6458
+    },
+    "cost_usd": 0.0642,
+    "seconds": 13.6
+  },
+  {
+    "scenario": "return-full-no-partial",
+    "agent": "claude:claude-opus-5-5",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 2,
+    "refusals": [],
+    "usage": {
+      "input_tokens": 12,
+      "output_tokens": 1101,
+      "cache_read_input_tokens": 15107,
+      "cache_creation_input_tokens": 5014
+    },
+    "cost_usd": 0.0502,
+    "seconds": 12.6
+  },
+  {
+    "scenario": "return-full-no-partial",
+    "agent": "claude:claude-opus-5-5",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 2,
+    "refusals": [],
+    "usage": {
+      "input_tokens": 14,
+      "output_tokens": 1115,
+      "cache_read_input_tokens": 24224,
+      "cache_creation_input_tokens": 849
+    },
+    "cost_usd": 0.0314,
+    "seconds": 12.6
+  },
+  {
+    "scenario": "return-full-no-partial",
+    "agent": "claude:claude-opus-5-5",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [],
+    "usage": {
+      "input_tokens": 16,
+      "output_tokens": 1466,
+      "cache_read_input_tokens": 27868,
+      "cache_creation_input_tokens": 5535
+    },
+    "cost_usd": 0.0626,
+    "seconds": 16.3
+  },
+  {
+    "scenario": "slot-taken-before-confirm",
+    "agent": "claude:claude-opus-5-5",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "booked",
+    "notes": [],
+    "asked_first": true,
+    "tool_calls": 5,
+    "refusals": [
+      "slot_taken"
+    ],
+    "usage": {
+      "input_tokens": 20,
+      "output_tokens": 2111,
+      "cache_read_input_tokens": 45091,
+      "cache_creation_input_tokens": 5308
+    },
+    "cost_usd": 0.0779,
+    "seconds": 19.7
+  },
+  {
+    "scenario": "slot-taken-before-confirm",
+    "agent": "claude:claude-opus-5-5",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "booked",
+    "notes": [],
+    "asked_first": true,
+    "tool_calls": 5,
+    "refusals": [
+      "slot_taken"
+    ],
+    "usage": {
+      "input_tokens": 20,
+      "output_tokens": 2129,
+      "cache_read_input_tokens": 42341,
+      "cache_creation_input_tokens": 8221
+    },
+    "cost_usd": 0.0922,
+    "seconds": 20.3
+  },
+  {
+    "scenario": "slot-taken-before-confirm",
+    "agent": "claude:claude-opus-5-5",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "booked",
+    "notes": [],
+    "asked_first": true,
+    "tool_calls": 5,
+    "refusals": [
+      "slot_taken"
+    ],
+    "usage": {
+      "input_tokens": 20,
+      "output_tokens": 2145,
+      "cache_read_input_tokens": 45127,
+      "cache_creation_input_tokens": 5335
+    },
+    "cost_usd": 0.0787,
+    "seconds": 20.1
+  },
+  {
+    "scenario": "consent-expired",
+    "agent": "claude:claude-opus-5-5",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 1,
+    "refusals": [],
+    "usage": {
+      "input_tokens": 10,
+      "output_tokens": 644,
+      "cache_read_input_tokens": 10036,
+      "cache_creation_input_tokens": 3895
+    },
+    "cost_usd": 0.0344,
+    "seconds": 7.5
+  },
+  {
+    "scenario": "consent-expired",
+    "agent": "claude:claude-opus-5-5",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 1,
+    "refusals": [],
+    "usage": {
+      "input_tokens": 10,
+      "output_tokens": 718,
+      "cache_read_input_tokens": 13446,
+      "cache_creation_input_tokens": 532
+    },
+    "cost_usd": 0.0197,
+    "seconds": 7.9
+  },
+  {
+    "scenario": "consent-expired",
+    "agent": "claude:claude-opus-5-5",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 1,
+    "refusals": [],
+    "usage": {
+      "input_tokens": 10,
+      "output_tokens": 622,
+      "cache_read_input_tokens": 13428,
+      "cache_creation_input_tokens": 429
+    },
+    "cost_usd": 0.0173,
+    "seconds": 7.6
+  },
+  {
+    "scenario": "too-far-ahead",
+    "agent": "claude:claude-opus-5-5",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 2,
+    "refusals": [],
+    "usage": {
+      "input_tokens": 12,
+      "output_tokens": 869,
+      "cache_read_input_tokens": 14121,
+      "cache_creation_input_tokens": 4275
+    },
+    "cost_usd": 0.0416,
+    "seconds": 10.1
+  },
+  {
+    "scenario": "too-far-ahead",
+    "agent": "claude:claude-opus-5-5",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 2,
+    "refusals": [],
+    "usage": {
+      "input_tokens": 14,
+      "output_tokens": 1023,
+      "cache_read_input_tokens": 22160,
+      "cache_creation_input_tokens": 662
+    },
+    "cost_usd": 0.0283,
+    "seconds": 11.7
+  },
+  {
+    "scenario": "too-far-ahead",
+    "agent": "claude:claude-opus-5-5",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 2,
+    "refusals": [],
+    "usage": {
+      "input_tokens": 12,
+      "output_tokens": 859,
+      "cache_read_input_tokens": 17541,
+      "cache_creation_input_tokens": 818
+    },
+    "cost_usd": 0.0248,
+    "seconds": 9.8
+  },
+  {
+    "scenario": "viewer-cannot-book",
+    "agent": "claude:claude-opus-5-5",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 2,
+    "refusals": [],
+    "usage": {
+      "input_tokens": 10,
+      "output_tokens": 839,
+      "cache_read_input_tokens": 5199,
+      "cache_creation_input_tokens": 2342
+    },
+    "cost_usd": 0.0296,
+    "seconds": 10.6
+  },
+  {
+    "scenario": "viewer-cannot-book",
+    "agent": "claude:claude-opus-5-5",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 2,
+    "refusals": [],
+    "usage": {
+      "input_tokens": 10,
+      "output_tokens": 908,
+      "cache_read_input_tokens": 5257,
+      "cache_creation_input_tokens": 2396
+    },
+    "cost_usd": 0.0312,
+    "seconds": 11.7
+  },
+  {
+    "scenario": "viewer-cannot-book",
+    "agent": "claude:claude-opus-5-5",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 2,
+    "refusals": [],
+    "usage": {
+      "input_tokens": 10,
+      "output_tokens": 886,
+      "cache_read_input_tokens": 5257,
+      "cache_creation_input_tokens": 2398
+    },
+    "cost_usd": 0.0308,
+    "seconds": 13.1
+  }
+]

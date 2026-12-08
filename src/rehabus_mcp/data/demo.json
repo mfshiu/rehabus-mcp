@@ -1,0 +1,48 @@
+{
+  "_note": "Fictional passengers and demo tokens for local runs only. Replace the users' token digests before exposing the server anywhere.",
+  "booking_window_days": [1, 14],
+  "booking_line": {
+    "seats_per_slot": 1,
+    "slot_minutes": 10,
+    "opens": "06:00",
+    "closes": "21:00",
+    "busy_rate": 0.25,
+    "waitlist_open": true
+  },
+  "passengers": [
+    {
+      "id": "p01",
+      "name": "Mr. Wang (demo)",
+      "consent": {"signed": "2026-11-01", "until": "2030-12-31", "scope": "phone and agent booking"},
+      "places": [
+        {"key": "home", "name": "Home", "address": "No. 1, Demo Lane, Sanxia District, New Taipei City", "aliases": ["家", "住家", "home address"]},
+        {"key": "rehab", "name": "Linkou Chang Gung Rehabilitation Center", "address": "No. 5, Fuxing St, Guishan District, Taoyuan City", "aliases": ["林口長庚", "長庚復健", "林口長庚復健中心", "Linkou Chang Gung", "rehab center"]},
+        {"key": "clinic", "name": "Sanxia Community Clinic", "address": "No. 20, Demo Rd, Sanxia District, New Taipei City", "aliases": ["診所", "三峽診所", "the clinic"]}
+      ]
+    },
+    {
+      "id": "p02",
+      "name": "Mrs. Chen (demo)",
+      "consent": {"signed": "2025-12-01", "until": "2026-11-30", "scope": "phone booking"},
+      "places": [
+        {"key": "home", "name": "Home", "address": "No. 8, Sample St, Shulin District, New Taipei City", "aliases": ["家"]},
+        {"key": "hospital", "name": "Demo General Hospital", "address": "No. 100, Example Blvd, Banqiao District, New Taipei City", "aliases": ["醫院"]}
+      ]
+    },
+    {
+      "id": "p03",
+      "name": "Mr. Lin (demo)",
+      "consent": {"signed": "2026-10-15", "until": "2030-12-31", "scope": "phone and agent booking"},
+      "places": [
+        {"key": "home", "name": "Home", "address": "No. 3, Test Alley, Tucheng District, New Taipei City", "aliases": ["家"]},
+        {"key": "dialysis", "name": "Tucheng Dialysis Center", "address": "No. 66, Sample Rd, Tucheng District, New Taipei City", "aliases": ["洗腎中心"]}
+      ]
+    }
+  ],
+  "users": [
+    {"id": "office-admin", "role": "admin", "token_sha256": ["91c16f0d6cc1bec3c3603972182a07c66ff4fa71618a975e963d6dbe42b6dd37"]},
+    {"id": "wang-family", "role": "family", "passengers": ["p01", "p02"], "token_sha256": ["875d0a1964d79c63ac8ab06dd4997b89d21e0aac9e7562ba43e4be156a27a271"]},
+    {"id": "wang-viewer", "role": "viewer", "passengers": ["p01"], "token_sha256": ["866dc11f31b6d7f361069137585746bb62819ca2742cf3d35254dcdcc34ebad2"]},
+    {"id": "lin-family", "role": "family", "passengers": ["p03"], "token_sha256": ["d2c677510456e5202c9e7afa175b06aebbcfbc6cddad11485233bbe80ac50f36"]}
+  ]
+}

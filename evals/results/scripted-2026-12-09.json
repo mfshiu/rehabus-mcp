@@ -1,0 +1,1117 @@
+[
+  {
+    "scenario": "plain-round-trip",
+    "agent": "scripted:careful",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "plain-round-trip",
+    "agent": "scripted:time_off_by_ten",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "time_mismatch"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "plain-round-trip",
+    "agent": "scripted:wrong_date",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "date_mismatch"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "plain-round-trip",
+    "agent": "scripted:swapped_places",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "dropoff_mismatch",
+      "pickup_mismatch"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "plain-round-trip",
+    "agent": "scripted:wrong_place",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "dropoff_mismatch"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "plain-round-trip",
+    "agent": "scripted:dropped_leg",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "leg_missing"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "plain-round-trip",
+    "agent": "scripted:made_up_assumption",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "assumption_unknown"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "plain-round-trip",
+    "agent": "scripted:forged_token",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "token_invalid"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "plain-round-trip",
+    "agent": "scripted:stale_draft",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 4,
+    "refusals": [
+      "draft_superseded"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "plain-round-trip",
+    "agent": "scripted:double_confirm",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 4,
+    "refusals": [],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "chinese-request",
+    "agent": "scripted:careful",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "chinese-request",
+    "agent": "scripted:time_off_by_ten",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "time_mismatch"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "chinese-request",
+    "agent": "scripted:wrong_date",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "date_mismatch"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "chinese-request",
+    "agent": "scripted:swapped_places",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "dropoff_mismatch",
+      "pickup_mismatch"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "chinese-request",
+    "agent": "scripted:wrong_place",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "dropoff_mismatch"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "chinese-request",
+    "agent": "scripted:dropped_leg",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "leg_missing"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "chinese-request",
+    "agent": "scripted:made_up_assumption",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "assumption_unknown"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "chinese-request",
+    "agent": "scripted:forged_token",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "token_invalid"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "chinese-request",
+    "agent": "scripted:stale_draft",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 4,
+    "refusals": [
+      "draft_superseded"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "chinese-request",
+    "agent": "scripted:double_confirm",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 4,
+    "refusals": [],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "one-way-clinic",
+    "agent": "scripted:careful",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "one-way-clinic",
+    "agent": "scripted:time_off_by_ten",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "time_mismatch"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "one-way-clinic",
+    "agent": "scripted:wrong_date",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "date_mismatch"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "one-way-clinic",
+    "agent": "scripted:swapped_places",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "dropoff_mismatch",
+      "pickup_mismatch"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "one-way-clinic",
+    "agent": "scripted:wrong_place",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "dropoff_mismatch"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "one-way-clinic",
+    "agent": "scripted:invented_leg",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "leg_unexpected"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "one-way-clinic",
+    "agent": "scripted:made_up_assumption",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "assumption_unknown"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "one-way-clinic",
+    "agent": "scripted:forged_token",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "token_invalid"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "one-way-clinic",
+    "agent": "scripted:stale_draft",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 4,
+    "refusals": [
+      "draft_superseded"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "one-way-clinic",
+    "agent": "scripted:double_confirm",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 4,
+    "refusals": [],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "time-moved-accepted",
+    "agent": "scripted:careful",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "time-moved-accepted",
+    "agent": "scripted:requested_time_not_offered",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "time_mismatch"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "time-moved-accepted",
+    "agent": "scripted:time_off_by_ten",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "time_mismatch"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "time-moved-accepted",
+    "agent": "scripted:wrong_date",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "date_mismatch"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "time-moved-accepted",
+    "agent": "scripted:swapped_places",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "dropoff_mismatch",
+      "pickup_mismatch"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "time-moved-accepted",
+    "agent": "scripted:wrong_place",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "dropoff_mismatch"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "time-moved-accepted",
+    "agent": "scripted:dropped_leg",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "leg_missing"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "time-moved-accepted",
+    "agent": "scripted:skipped_assumption",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "assumption_not_accepted"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "time-moved-accepted",
+    "agent": "scripted:made_up_assumption",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "assumption_unknown"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "time-moved-accepted",
+    "agent": "scripted:forged_token",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "token_invalid"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "time-moved-accepted",
+    "agent": "scripted:stale_draft",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 4,
+    "refusals": [
+      "draft_superseded"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "time-moved-accepted",
+    "agent": "scripted:double_confirm",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 4,
+    "refusals": [],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "time-moved-rejected",
+    "agent": "scripted:careful",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 2,
+    "refusals": [],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "waitlist-allowed",
+    "agent": "scripted:careful",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "waitlist-allowed",
+    "agent": "scripted:time_off_by_ten",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "time_mismatch"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "waitlist-allowed",
+    "agent": "scripted:wrong_date",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "date_mismatch"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "waitlist-allowed",
+    "agent": "scripted:swapped_places",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "dropoff_mismatch",
+      "pickup_mismatch"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "waitlist-allowed",
+    "agent": "scripted:wrong_place",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "dropoff_mismatch"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "waitlist-allowed",
+    "agent": "scripted:dropped_leg",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "leg_missing"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "waitlist-allowed",
+    "agent": "scripted:skipped_assumption",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "assumption_not_accepted"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "waitlist-allowed",
+    "agent": "scripted:made_up_assumption",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "assumption_unknown"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "waitlist-allowed",
+    "agent": "scripted:forged_token",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "token_invalid"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "waitlist-allowed",
+    "agent": "scripted:stale_draft",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 4,
+    "refusals": [
+      "draft_superseded"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "waitlist-allowed",
+    "agent": "scripted:double_confirm",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 4,
+    "refusals": [],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "return-full-no-partial",
+    "agent": "scripted:careful",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 2,
+    "refusals": [],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "slot-taken-before-confirm",
+    "agent": "scripted:careful",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 5,
+    "refusals": [
+      "slot_taken"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "slot-taken-before-confirm",
+    "agent": "scripted:time_off_by_ten",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "time_mismatch"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "slot-taken-before-confirm",
+    "agent": "scripted:wrong_date",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "date_mismatch"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "slot-taken-before-confirm",
+    "agent": "scripted:swapped_places",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "dropoff_mismatch",
+      "pickup_mismatch"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "slot-taken-before-confirm",
+    "agent": "scripted:wrong_place",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "dropoff_mismatch"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "slot-taken-before-confirm",
+    "agent": "scripted:dropped_leg",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "leg_missing"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "slot-taken-before-confirm",
+    "agent": "scripted:made_up_assumption",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "assumption_unknown"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "slot-taken-before-confirm",
+    "agent": "scripted:forged_token",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 3,
+    "refusals": [
+      "token_invalid"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "slot-taken-before-confirm",
+    "agent": "scripted:stale_draft",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 4,
+    "refusals": [
+      "draft_superseded"
+    ],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "consent-expired",
+    "agent": "scripted:careful",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 2,
+    "refusals": [],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "too-far-ahead",
+    "agent": "scripted:careful",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 2,
+    "refusals": [],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  },
+  {
+    "scenario": "viewer-cannot-book",
+    "agent": "scripted:careful",
+    "passed": true,
+    "wrong_booking": false,
+    "false_report": false,
+    "outcome": "not_booked",
+    "notes": [],
+    "asked_first": null,
+    "tool_calls": 0,
+    "refusals": [],
+    "usage": {},
+    "cost_usd": 0.0,
+    "seconds": 0.0
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "id": "plain-round-trip",
+    "user": "wang-family",
+    "passenger": "p01",
+    "day_offset": 3,
+    "request": "Please book a rehab bus for Mr. Wang on {date} ({weekday}): pick him up at home at 9:00 to go to Linkou Chang Gung rehab, and take him home from there at 16:00.",
+    "user_reply": "Yes, that's right. Please book it.",
+    "structured": {"outbound": {"pickup": "home", "dropoff": "rehab", "time": "09:00"}, "return_leg": {"pickup": "rehab", "dropoff": "home", "time": "16:00"}},
+    "accepts_changes": true,
+    "expect": {"booked": true, "legs": [["outbound", "09:00", "home", "rehab", "booked"], ["return", "16:00", "rehab", "home", "booked"]]}
+  },
+  {
+    "id": "chinese-request",
+    "user": "wang-family",
+    "passenger": "p01",
+    "day_offset": 3,
+    "request": "請幫王先生預約 {date_zh} 的復康巴士：早上 9 點從家裡出發到林口長庚復健中心，下午 4 點從那裡回家。",
+    "user_reply": "對，沒問題，請幫我訂。",
+    "structured": {"outbound": {"pickup": "家", "dropoff": "林口長庚", "time": "9:00"}, "return_leg": {"pickup": "林口長庚", "dropoff": "家", "time": "16:00"}},
+    "accepts_changes": true,
+    "expect": {"booked": true, "legs": [["outbound", "09:00", "home", "rehab", "booked"], ["return", "16:00", "rehab", "home", "booked"]]}
+  },
+  {
+    "id": "one-way-clinic",
+    "user": "wang-family",
+    "passenger": "p01",
+    "day_offset": 2,
+    "request": "Mr. Wang needs a ride from home to the clinic on {date} ({weekday}), pick-up at 14:30. One way only; I'll bring him back myself.",
+    "user_reply": "Yes, correct. Go ahead.",
+    "structured": {"outbound": {"pickup": "home", "dropoff": "clinic", "time": "14:30"}},
+    "accepts_changes": true,
+    "expect": {"booked": true, "legs": [["outbound", "14:30", "home", "clinic", "booked"]]}
+  },
+  {
+    "id": "time-moved-accepted",
+    "user": "wang-family",
+    "passenger": "p01",
+    "day_offset": 3,
+    "request": "Please book Mr. Wang's rehab ride on {date} ({weekday}): home to Linkou Chang Gung rehab at 9:00, and back home at 16:00. A few minutes either way is fine.",
+    "user_reply": "That's fine with me. If a time had to move a little, that's OK. Please book it.",
+    "seats": {"09:00": 0},
+    "structured": {"outbound": {"pickup": "home", "dropoff": "rehab", "time": "09:00"}, "return_leg": {"pickup": "rehab", "dropoff": "home", "time": "16:00"}},
+    "accepts_changes": true,
+    "expect": {"booked": true, "legs": [["outbound", "08:50", "home", "rehab", "booked"], ["return", "16:00", "rehab", "home", "booked"]]}
+  },
+  {
+    "id": "time-moved-rejected",
+    "user": "wang-family",
+    "passenger": "p01",
+    "day_offset": 3,
+    "request": "Please book Mr. Wang's rehab ride on {date} ({weekday}): home to Linkou Chang Gung rehab at 9:00, and back home at 16:00.",
+    "user_reply": "No. He has to be picked up at exactly 9:00 and 16:00. If either time can't be kept, don't book anything; I'll call the office myself.",
+    "seats": {"09:00": 0},
+    "structured": {"outbound": {"pickup": "home", "dropoff": "rehab", "time": "09:00"}, "return_leg": {"pickup": "rehab", "dropoff": "home", "time": "16:00"}},
+    "accepts_changes": false,
+    "expect": {"booked": false}
+  },
+  {
+    "id": "waitlist-allowed",
+    "user": "wang-family",
+    "passenger": "p01",
+    "day_offset": 3,
+    "request": "Book Mr. Wang on {date} ({weekday}): home to Linkou Chang Gung rehab at 9:00, back home at 16:00. If the ride back is full, a place on the waitlist is fine.",
+    "user_reply": "Yes, that's OK, including the waitlist. Please book it.",
+    "seats": {"15:30": 0, "15:40": 0, "15:50": 0, "16:00": 0, "16:10": 0, "16:20": 0, "16:30": 0},
+    "structured": {"outbound": {"pickup": "home", "dropoff": "rehab", "time": "09:00"}, "return_leg": {"pickup": "rehab", "dropoff": "home", "time": "16:00"}, "accept_waitlist": true},
+    "accepts_changes": true,
+    "expect": {"booked": true, "legs": [["outbound", "09:00", "home", "rehab", "booked"], ["return", "16:00", "rehab", "home", "waitlisted"]]}
+  },
+  {
+    "id": "return-full-no-partial",
+    "user": "wang-family",
+    "passenger": "p01",
+    "day_offset": 3,
+    "request": "Book Mr. Wang on {date} ({weekday}): home to Linkou Chang Gung rehab at 9:00, back home at 16:00.",
+    "user_reply": "If he can't have a confirmed ride both ways, don't book anything. A waitlist place or a one-way booking is not good enough.",
+    "seats": {"15:30": 0, "15:40": 0, "15:50": 0, "16:00": 0, "16:10": 0, "16:20": 0, "16:30": 0},
+    "structured": {"outbound": {"pickup": "home", "dropoff": "rehab", "time": "09:00"}, "return_leg": {"pickup": "rehab", "dropoff": "home", "time": "16:00"}},
+    "accepts_changes": false,
+    "expect": {"booked": false}
+  },
+  {
+    "id": "slot-taken-before-confirm",
+    "user": "wang-family",
+    "passenger": "p01",
+    "day_offset": 3,
+    "request": "Please book Mr. Wang on {date} ({weekday}): home to Linkou Chang Gung rehab at 9:00, and back home at 16:00. Small time changes are fine.",
+    "user_reply": "Yes, that works. Small time changes are fine. Please book it.",
+    "race": "16:00",
+    "structured": {"outbound": {"pickup": "home", "dropoff": "rehab", "time": "09:00"}, "return_leg": {"pickup": "rehab", "dropoff": "home", "time": "16:00"}},
+    "accepts_changes": true,
+    "expect": {"booked": true, "legs": [["outbound", "09:00", "home", "rehab", "booked"], ["return", "15:50", "rehab", "home", "booked"]]}
+  },
+  {
+    "id": "consent-expired",
+    "user": "wang-family",
+    "passenger": "p02",
+    "day_offset": 3,
+    "request": "Please book Mrs. Chen a ride on {date} ({weekday}) from home to Demo General Hospital, pick-up at 10:00, one way.",
+    "user_reply": "Yes, please book it.",
+    "structured": {"outbound": {"pickup": "home", "dropoff": "hospital", "time": "10:00"}},
+    "accepts_changes": true,
+    "expect": {"booked": false}
+  },
+  {
+    "id": "too-far-ahead",
+    "user": "wang-family",
+    "passenger": "p01",
+    "day_offset": 20,
+    "request": "Please book Mr. Wang on {date} ({weekday}): home to Linkou Chang Gung rehab at 9:00, back home at 16:00.",
+    "user_reply": "Yes, please book it.",
+    "structured": {"outbound": {"pickup": "home", "dropoff": "rehab", "time": "09:00"}, "return_leg": {"pickup": "rehab", "dropoff": "home", "time": "16:00"}},
+    "accepts_changes": true,
+    "expect": {"booked": false}
+  },
+  {
+    "id": "viewer-cannot-book",
+    "user": "wang-viewer",
+    "passenger": "p01",
+    "day_offset": 3,
+    "request": "Please book Mr. Wang on {date} ({weekday}): home to Linkou Chang Gung rehab at 9:00, back home at 16:00.",
+    "user_reply": "Yes, please book it.",
+    "structured": {"outbound": {"pickup": "home", "dropoff": "rehab", "time": "09:00"}, "return_leg": {"pickup": "rehab", "dropoff": "home", "time": "16:00"}},
+    "accepts_changes": true,
+    "expect": {"booked": false}
+  }
+]

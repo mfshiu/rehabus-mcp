@@ -1,0 +1,54 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: pip install -e ".[dev,eval]"
+      - run: pytest
+      - name: Fault-injection eval (fails on any wrong booking)
+        run: python -m rehabus_mcp.evals --agent scripted --out eval-report
+      - if: matrix.python == '3.13'
+        uses: actions/upload-artifact@v4
+        with:
+          name: eval-report
+          path: eval-report
+
+  container:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install .
+      - run: docker build -t rehabus-mcp:local .
+      - name: Smoke test the container
+        run: |
+          docker run -d --name mcp -p 8000:8000 -e REHABUS_MCP_AUDIT_LOG=- rehabus-mcp:local
+          for i in $(seq 30); do curl -fs localhost:8000/healthz && break; sleep 1; done
+          python -m rehabus_mcp.smoke http://localhost:8000 demo-wang-family-token
+          docker logs mcp 2>&1 | tail -n 20
+      - name: Deploy to a kind cluster and smoke test
+        run: |
+          command -v kind || { curl -fsSLo kind https://kind.sigs.k8s.io/dl/v0.27.0/kind-linux-amd64 && chmod +x kind && sudo mv kind /usr/local/bin/; }
+          kind create cluster --name ci --wait 120s
+          kind load docker-image rehabus-mcp:local --name ci
+          kubectl apply -f deploy/k8s.yaml
+          kubectl rollout status deployment/rehabus-mcp --timeout=180s
+          kubectl port-forward service/rehabus-mcp 8001:80 > /tmp/port-forward.log 2>&1 &
+          for i in $(seq 30); do curl -fs localhost:8001/healthz && break; sleep 1; done
+          python -m rehabus_mcp.smoke http://localhost:8001 demo-wang-family-token
+          kubectl logs deployment/rehabus-mcp | tail -n 20

@@ -1,0 +1,86 @@
+# One replica: drafts and bookings live in process memory. Running more than one needs the
+# drafts and bookings moved to a shared store first, and the same REHABUS_MCP_SECRET everywhere.
+apiVersion: v1
+kind: Secret
+metadata:
+  name: rehabus-mcp
+type: Opaque
+stringData:
+  # Replace before using anywhere real: openssl rand -hex 32
+  REHABUS_MCP_SECRET: replace-me-with-64-random-hex-characters
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: rehabus-mcp
+  labels:
+    app: rehabus-mcp
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: rehabus-mcp
+  template:
+    metadata:
+      labels:
+        app: rehabus-mcp
+      annotations:
+        prometheus.io/scrape: "true"
+        prometheus.io/port: "8000"
+        prometheus.io/path: /metrics
+    spec:
+      automountServiceAccountToken: false
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: server
+          image: rehabus-mcp:local
+          imagePullPolicy: IfNotPresent
+          env:
+            - name: REHABUS_MCP_AUDIT_LOG
+              value: "-"
+            - name: REHABUS_MCP_PUBLIC_URL
+              value: http://localhost:8001/mcp
+          envFrom:
+            - secretRef:
+                name: rehabus-mcp
+          ports:
+            - name: http
+              containerPort: 8000
+          readinessProbe:
+            httpGet:
+              path: /healthz
+              port: http
+            periodSeconds: 5
+          livenessProbe:
+            httpGet:
+              path: /healthz
+              port: http
+            periodSeconds: 20
+          resources:
+            requests:
+              cpu: 50m
+              memory: 96Mi
+            limits:
+              cpu: 500m
+              memory: 256Mi
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop: ["ALL"]
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: rehabus-mcp
+spec:
+  selector:
+    app: rehabus-mcp
+  ports:
+    - name: http
+      port: 80
+      targetPort: http
